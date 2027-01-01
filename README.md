@@ -7,5 +7,5 @@
 - `blog/`, `post/` — блог, `portfolio/` — портфоліо
 - `assets/` — стилі, фото, відео, шрифти
 
-Щоб під'єднати домен: Settings → Pages → Custom domain → `www.gotobiplatform.com`.
+Домен `www.gotobiplatform.com` під'єднано через файл `CNAME`, не видаляй його.
 Форма внизу сторінок ще не підключена до сервісу прийому листів.
